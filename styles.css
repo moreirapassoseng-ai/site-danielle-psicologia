@@ -86,6 +86,8 @@ details p{padding:0 0 22px}
 .contato{background:var(--piso)}
 .contato .dentro{display:flow-root}
 .contato img{float:right;width:min(38%,380px);aspect-ratio:1;object-fit:cover;border-radius:16px;margin:0 0 0 40px}
+.email{margin-top:20px}
+footer a{color:inherit}
 .aviso{margin-top:18px;font-weight:600}
 footer{background:var(--vinho);color:#fdeaee;font-size:1rem}
 footer .dentro{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 48px;padding-block:40px}

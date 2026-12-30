@@ -14,6 +14,8 @@
   // Perguntas opcionais só aparecem quando o dado existe.
   $$("[data-opcional]").forEach((el) => { if (!DADOS[el.dataset.opcional]) el.remove(); });
 
+  $$("[data-email]").forEach((a) => { a.href = "mailto:" + DADOS.email; a.textContent = DADOS.email; });
+
   if (DADOS.foto) {
     const img = new Image();
     img.src = DADOS.foto;
