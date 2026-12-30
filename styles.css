@@ -45,6 +45,22 @@ button[aria-pressed=true]{background:var(--rosa);border-color:var(--rosa);color:
 .painel dt{font-weight:700;font-size:1.12rem}
 .painel dd,.ficha dd{margin:4px 0 0}
 
+.tcc{background:#efe5f4}
+.tcc h2{max-width:20em}
+.tcc h3{margin-top:56px;font-size:1.35rem}
+.ciclo{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.ciclo li{background:#fff;padding:20px 22px}
+.ciclo b,.novo b{display:block;color:var(--vinho);margin-bottom:4px}
+.novo{max-width:none;margin-top:4px;padding:20px 22px;background:#d9c3e4;font-size:1.12rem}
+.tecnicas{margin:20px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px}
+.tecnicas dt{font-weight:700;font-size:1.12rem}
+.tecnicas dd{margin:4px 0 0}
+.brincar{margin-top:56px;padding:clamp(24px,4vw,44px);background:var(--parede);border-radius:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}
+.brincar h3{margin:0 0 10px}
+.brincar ul{list-style:none;margin:0;padding:0}
+.brincar li{padding:10px 0;border-bottom:1px solid #e3a9b6}
+.brincar li:last-child{border:0}
+
 .passos{background:var(--parede)}
 .passos ol{list-style:none;counter-reset:p;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 .passos li{counter-increment:p}
@@ -68,6 +84,8 @@ summary{cursor:pointer;padding:18px 0;font-weight:650;font-size:1.1rem;color:var
 details p{padding:0 0 22px}
 
 .contato{background:var(--piso)}
+.contato .dentro{display:flow-root}
+.contato img{float:right;width:min(38%,380px);aspect-ratio:1;object-fit:cover;border-radius:16px;margin:0 0 0 40px}
 .aviso{margin-top:18px;font-weight:600}
 footer{background:var(--vinho);color:#fdeaee;font-size:1rem}
 footer .dentro{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 48px;padding-block:40px}
@@ -77,16 +95,18 @@ footer p{max-width:52ch}
   .hero{grid-template-columns:minmax(0,1fr);gap:0;background:linear-gradient(to top,var(--piso) 90px,var(--parede) 90px)}
   .hero-texto{padding-bottom:20px}
   .sala{max-width:560px;margin:auto}
-  .passos ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .passos ol,.tecnicas,.ciclo{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sobre .dentro,.duvidas .dentro{grid-template-columns:minmax(0,1fr)}
   .retrato{max-width:320px}
 }
 @media(max-width:700px){
+  .ciclo li,.novo{padding:14px}
+  .contato img{float:none;display:block;width:100%;max-width:320px;margin:0 0 28px}
   .topo{padding-block:10px}
   nav{display:none}
   .idades,.abas{gap:6px}
   .idades button,.abas button{padding-inline:12px}
-  .painel dl,.passos ol{grid-template-columns:minmax(0,1fr)}
+  .painel dl,.passos ol,.tecnicas,.brincar{grid-template-columns:minmax(0,1fr)}
   .acoes .botao{width:100%;justify-content:center}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lugar.ativo{transition:none}}

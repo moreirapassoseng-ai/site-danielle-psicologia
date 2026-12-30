@@ -11,6 +11,9 @@
     el.replaceChildren(falta);
   });
 
+  // Perguntas opcionais só aparecem quando o dado existe.
+  $$("[data-opcional]").forEach((el) => { if (!DADOS[el.dataset.opcional]) el.remove(); });
+
   if (DADOS.foto) {
     const img = new Image();
     img.src = DADOS.foto;
@@ -18,6 +21,13 @@
     const retrato = document.getElementById("retrato");
     retrato.replaceChildren(img);
     retrato.classList.add("com-foto");
+  }
+
+  if (DADOS.fotoContato) {
+    const img = new Image();
+    img.src = DADOS.fotoContato;
+    img.alt = "Danielle segurando um livro de Terapia Cognitivo-Comportamental";
+    document.querySelector("#contato .dentro").prepend(img);
   }
 
   // Botões de contato
